@@ -310,7 +310,11 @@ section{
     margin: 0;
     width: 96%;
     justify-content: right;
-    font-size: 0.7rem;
+    font-size: 0.1rem;
+}
+.c-totalobitdo{
+  font-size: 0.6rem;
+  padding-right: 1rem;
 }
 .b-infoc{
   background-color: white;
