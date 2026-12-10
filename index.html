@@ -11,7 +11,6 @@
     <link rel="icon" type="image/png" href="https://itbi.novaiguacu.rj.gov.br/img/brasao.png">
     <link rel="apple-touch-icon" href="https://itbi.novaiguacu.rj.gov.br/img/brasao.png">
 </head>
-</head>
 <body>
 <header>
     <div class="container-header">
@@ -167,9 +166,7 @@
                                 </label>
                                 <input type="date" 
                                     name="dataexercicioservidor" 
-                                    id="dataexercicioservidor"
-                                    min="2000-01-01"
-                                    max="2026-01-23">
+                                    id="dataexercicioservidor">
                             </div>
                     </div>
                 </div>
@@ -303,14 +300,14 @@
                             1. Cumpre o horário de trabalho. Informa, de imediato, imprevistos que impeçam o seu comparecimento ou cumprimento do horário.
                         </div>
                             <div class="c-alternativas">
-                                    <input type="radio" value="1" name="q2p1" id="q2p1nota1" class="score-radio2">
-                                    <label for="q2p1nota1">1</label>
-                                    <input type="radio" value="3" name="q2p1" id="q2p1nota3" class="score-radio2">
-                                    <label for="q2p1nota3">3</label>
-                                    <input type="radio" value="5" name="q2p1" id="q2p1nota5" class="score-radio2">
-                                    <label for="q2p1nota5">5</label>
-                                    <input type="radio" value="7" name="q2p1" id="q2p1nota7" class="score-radio2">
-                                    <label for="q2p1nota7">7</label>
+                                <input type="radio" value="1" name="q2p1" id="q2p1nota1" class="score-radio2">
+                                <label for="q2p1nota1">1</label>
+                                <input type="radio" value="3" name="q2p1" id="q2p1nota3" class="score-radio2">
+                                <label for="q2p1nota3">3</label>
+                                <input type="radio" value="5" name="q2p1" id="q2p1nota5" class="score-radio2">
+                                <label for="q2p1nota5">5</label>
+                                <input type="radio" value="7" name="q2p1" id="q2p1nota7" class="score-radio2">
+                                <label for="q2p1nota7">7</label>
                             </div>
                         </div>
                     <div class="b-pergunta">
@@ -709,53 +706,52 @@
                 <legend>Resumo da avaliação por quesitos</legend>
 
                 <div class="b-tabela">
-                    <table class="tabela-pontuacao">
+                    <table class="tabela-pontuacao" id="fonte-tabela">
                         <thead>
                             <tr>
                                 <th>Fatores da Avaliação</th><th>Pesos</th><th>Pontos obtidos</th><th>TOTAL</th>
                             </tr>
                         </thead>
 
-                    <tbody>
-                        <tr id="linha-assiduidade">
-                            <td>Assiduidade</td>
-                            <td id="peso-assiduidade">4</td>
-                            <td id="pts-assiduidade">0</td>
-                            <td id="total-assiduidade">0</td>
-                        </tr>
-                        <tr id="linha-disciplina">
-                            <td>Disciplina</td>
-                            <td>4</td>
-                            <td id="pts-disciplina">0</td>
-                            <td id="total-disciplina">0</td>
-                        </tr>
-                        <tr id="linha-iniciativa">
-                            <td>Capacidade de Iniciativa</td>
-                            <td>2</td>
-                            <td id="pts-iniciativa">0</td>
-                            <td id="total-iniciativa">0</td>
-                        </tr>
-                        <tr id="linha-produtividade">
-                            <td>Produtividade</td>
-                            <td>5</td>
-                            <td id="pts-produtividade">0</td>
-                            <td id="total-produtividade">0</td>
-                        </tr>
-                        <tr id="linha-responsabilidade">
-                            <td>Responsabilidade</td> 
-                            <td id="peso-responsabilidade">5</td> 
-                            <td id="pts-responsabilidade">0</td> 
-                            <td id="total-responsabilidade">0</td>
-                        </tr>
-                        <tr>
-                            <td colspan="3">Total Geral de Pontos</td> <td id="total-geralpontos">0</td>
-                        </tr>
-                        <tr>
-                            <td colspan="3">Percentual Total Alcançado</td> <td id="percentual-total">0%</td>
-                        </tr>
-                    </tbody>
-                    
-                </table>
+                        <tbody>
+                            <tr id="linha-assiduidade">
+                                <td>Assiduidade</td>
+                                <td id="peso-assiduidade">4</td>
+                                <td id="pts-assiduidade">0</td>
+                                <td id="total-assiduidade">0</td>
+                            </tr>
+                            <tr id="linha-disciplina">
+                                <td>Disciplina</td>
+                                <td>4</td>
+                                <td id="pts-disciplina">0</td>
+                                <td id="total-disciplina">0</td>
+                            </tr>
+                            <tr id="linha-iniciativa">
+                                <td>Capacidade de Iniciativa</td>
+                                <td>2</td>
+                                <td id="pts-iniciativa">0</td>
+                                <td id="total-iniciativa">0</td>
+                            </tr>
+                            <tr id="linha-produtividade">
+                                <td>Produtividade</td>
+                                <td>5</td>
+                                <td id="pts-produtividade">0</td>
+                                <td id="total-produtividade">0</td>
+                            </tr>
+                            <tr id="linha-responsabilidade">
+                                <td>Responsabilidade</td> 
+                                <td id="peso-responsabilidade">5</td> 
+                                <td id="pts-responsabilidade">0</td> 
+                                <td id="total-responsabilidade">0</td>
+                            </tr>
+                            <tr>
+                                <td colspan="3">Total Geral de Pontos</td> <td id="total-geralpontos">0</td>
+                            </tr>
+                            <tr>
+                                <td colspan="3">Percentual Total Alcançado</td> <td id="percentual-total">0%</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 
                 <!--Resultado (Apto, Apto com restrições ou inapto)-->
                 <div class="b-apto-inapto">
@@ -779,7 +775,7 @@
 
         <div class="c-bloco-assinatura" id="bloco-chefe">
             <div class="data-carimbo">
-                <p>Data: _____/_____/_____</p>
+                <p>Data: <span id="datadehoje">_____/_____/_____</span></p>
             </div>
                             
             <div class="carimbo" id="carimbo-chefe">
@@ -888,7 +884,7 @@
                             
                         </div><!-- Bloco que some da principa mas vai para impressão-->
                     </div><!--b-assinaturas-->
-            </fieldset>    
+</fieldset>    
             <div class="a-botao">
                 <button type="button" onclick="prepararImpressao()" class="botao">Imprimir Avaliação</button>
                     <p id="mensagem"></p>

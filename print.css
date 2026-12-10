@@ -26,7 +26,7 @@ html{
 }
 body {
     padding: 0;
-    margin: 1rem;
+    margin: 2rem;
 }
 
 header {
@@ -132,6 +132,7 @@ legend {
 .a-tabela{
   page-break-before: always;
   break-before: page;
+  margin-top: 3rem;
 }
 
 .b-dados-servidor {
@@ -411,6 +412,7 @@ input[type="radio"]:disabled + label {
 #id-tabela, #quesito-3, #id-infoc {
         /* Força o início de uma nova página antes deste fieldset */
         break-before: page;
+        margin-top: 3rem;
 }
 
 .tabela-pontuacao{
@@ -442,7 +444,9 @@ input[type="radio"]:disabled + label {
 .b-tabela{
   background-color: white;
   width: 85%;
-  font-size: 0.8rem;
+}
+#fonte-tabela {
+  font-size: 5rem;
 }
 
 .a-botao {
